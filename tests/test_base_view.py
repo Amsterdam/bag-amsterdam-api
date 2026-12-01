@@ -157,7 +157,7 @@ class TestBaseProxyView:
         )
 
         url = reverse("bag-adressen")
-        token = build_jwt_token(["FP/MDW"])
+        token = build_jwt_token(["BAG"])
         headers = {
             "Authorization": f"Bearer {token}",
             "Accept": "application/json",
@@ -178,7 +178,7 @@ class TestBaseProxyView:
         )
 
         url = reverse("bag-adressen")
-        token = build_jwt_token(["FP/MDW"])
+        token = build_jwt_token(["BAG"])
         headers = {
             "Authorization": f"Bearer {token}",
             "Accept": "application/json",
@@ -190,7 +190,7 @@ class TestBaseProxyView:
     def test_index_view(self, api_client):
         """Prove that index view works"""
         url = reverse("bag-index")
-        token = build_jwt_token(["FP/MDW"])
+        token = build_jwt_token(["BAG"])
         response = api_client.get(
             url,
             headers={
@@ -249,7 +249,7 @@ class TestBaseProxyView:
         )
 
         url = reverse("bag-adressen-detail", kwargs={"id": "0484200002040489"})
-        token = build_jwt_token(["FP/MDW"])
+        token = build_jwt_token(["BAG"])
         response = api_client.get(
             url,
             {"expand": "false"},
@@ -270,7 +270,7 @@ class TestBaseProxyView:
         )
 
         url = reverse("bag-adressen")
-        token = build_jwt_token(["FP/MDW"])
+        token = build_jwt_token(["BAG"])
 
         response = api_client.get(
             url,
@@ -309,7 +309,7 @@ class TestBaseProxyView:
         )
 
         url = reverse("bag-adressen")
-        token = build_jwt_token(["FP/MDW"])
+        token = build_jwt_token(["BAG"])
 
         response = api_client.get(
             url,
@@ -361,7 +361,7 @@ class TestBaseProxyView:
         )
 
         url = reverse("bag-adresobjecten")
-        token = build_jwt_token(["FP/MDW"])
+        token = build_jwt_token(["BAG"])
 
         response = api_client.get(
             url,
@@ -416,7 +416,7 @@ class TestBaseProxyView:
         )
 
         url = reverse("bag-adresobjecten")
-        token = build_jwt_token(["FP/MDW"])
+        token = build_jwt_token(["BAG"])
 
         response = api_client.get(
             url,
@@ -469,7 +469,7 @@ class TestBaseProxyView:
         )
 
         url = reverse("bag-ligplaatsen")
-        token = build_jwt_token(["FP/MDW"])
+        token = build_jwt_token(["BAG"])
 
         response = api_client.get(
             url,
@@ -522,7 +522,7 @@ class TestBaseProxyView:
         )
 
         url = reverse("bag-adresobjecten")
-        token = build_jwt_token(["FP/MDW"])
+        token = build_jwt_token(["BAG"])
 
         response = api_client.get(
             url,
