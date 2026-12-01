@@ -36,12 +36,12 @@ class AdresObjectQP(AdresObjectDetailQP):
     oppervlakte_min: int | None = Field(
         default=None,
         validation_alias="oppervlakte[min]",
-        gte=0,
+        ge=0,
     )
     oppervlakte_max: int | None = Field(
         default=None,
         validation_alias="oppervlakte[max]",
-        lte=999999,
+        le=999999,
     )
     gebruiksdoelen: enums.Gebruiksdoel | None = None
     type: enums.Type | None = None
@@ -184,11 +184,11 @@ class PandenQP(PandenDetailQP):
     bbox: BoundingBox | None = None
     status_pand: enums.Status | None = None
     geconstateerd: bool | None = None
-    bouwjaar_min: int | None = Field(default=None, validation_alias="bouwjaar[min]", gte=0)
+    bouwjaar_min: int | None = Field(default=None, validation_alias="bouwjaar[min]", ge=0)
     bouwjaar_max: int | None = Field(
         default=None,
         validation_alias="bouwjaar[max]",
-        lte=9999,
+        le=9999,
     )
     nummeraanduiding_identificatie: str | None = None
     adresseerbaar_object_identificatie: str | None = None
@@ -233,12 +233,12 @@ class VerblijfsobjectenQP(VerblijfsobjectenDetailQP):
     oppervlakte_min: int | None = Field(
         default=None,
         validation_alias="oppervlakte[min]",
-        gte=0,
+        ge=0,
     )
     oppervlakte_max: int | None = Field(
         default=None,
         validation_alias="oppervlakte[max]",
-        lte=999999,
+        le=999999,
     )
     gebruiksdoelen: enums.Gebruiksdoel | None = None
 
