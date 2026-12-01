@@ -36,7 +36,7 @@ class BaseProxyView(APIView):
     #: Which endpoint to proxy
     endpoint_url: str = None
     #: The base scopes needed for all requests
-    needed_scopes: set = {"FP/MDW"}
+    needed_scopes: set = {"BAG"}
     #: The query parameters needed for filtering
     query_parameters: type[BaseModel] | None = None
 
