@@ -189,7 +189,7 @@ dev = [
     { name = "requests-mock", specifier = "==1.12.1" },
     { name = "ruff", specifier = "==0.17.6" },
     { name = "termcolor", specifier = "==3.3.0" },
-    { name = "ty", specifier = ">=0.0.72" },
+    { name = "ty", specifier = "==1.2.0" },
 ]
 
 [[package]]
