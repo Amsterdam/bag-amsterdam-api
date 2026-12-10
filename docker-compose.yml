@@ -3,8 +3,9 @@ services:
     build:
       context: .
     ports:
-      - "8098:8000"
+      - "8015:8000"
     environment:
+      URL: "http://localhost:8015/"
       UWSGI_STATIC_MAP: "/bag_amsterdam_api/static=/static"
       SECRET_KEY: insecure
       #DATABASE_URL: "${DATABASE_URL:-postgresql://postgres:insecure@database/dataservices}"
