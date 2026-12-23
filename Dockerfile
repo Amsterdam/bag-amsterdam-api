@@ -11,11 +11,11 @@ WORKDIR /app
 COPY ./pyproject.toml ./uv.lock ./
 
 
-RUN uv sync --frozen --no-install-project --all-groups
+RUN uv sync --frozen --no-install-project --all-groups --no-group orjson
 COPY /src /app/src
 COPY tests /app/tests
 
-RUN uv sync --frozen --all-groups
+RUN uv sync --frozen --all-groups --no-group orjson
 
 # Start runtime image,
 FROM ghcr.io/astral-sh/uv:0.13-python3.14-trixie-slim
